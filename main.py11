@@ -1,0 +1,4 @@
+item = 'お茶'
+price = '150'
+print(f'{item}は{price}円です')
+print(f'税込{int(int(price) * 1.1)}円です')
