@@ -1,0 +1,7 @@
+item_name = 'お茶'
+price = 150
+tax_rate = 0.1
+tax_included=int(price*(1+tax_rate))
+print(f'お茶: 税込{tax_included}円')
+count=2
+print(f'{count}個の合計: {tax_included*count}円')
