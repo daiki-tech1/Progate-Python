@@ -1,0 +1,7 @@
+quantity_text = '3'
+tax_rate_text = '0.1'  
+price = 150
+total=int('3')*150
+print(total)
+print(float(tax_rate_text))
+print('合計は'+str(total)+'円です')
