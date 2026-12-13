@@ -1,0 +1,4 @@
+item_name='お茶'
+print(item_name)
+price=150
+print(price)
