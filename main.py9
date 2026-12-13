@@ -1,0 +1,8 @@
+price = 150        
+tax_rate = 0.1     
+item_name = 'お茶'  
+in_stock = True   
+print(type(price))
+print(type(tax_rate))
+print(type(item_name))
+print(type(in_stock))
