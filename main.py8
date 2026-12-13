@@ -1,0 +1,6 @@
+sales = 150
+print(sales)
+sales=sales+120
+print(sales)
+sales += 200
+print(sales)
