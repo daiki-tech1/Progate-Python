@@ -1,0 +1,9 @@
+valid_coupons = ['NINJA10', 'SALE20']
+coupon = 'NINJA10'
+if coupon in valid_coupons:
+    print('クーポンを適用しました')
+
+
+item = '特茶'
+if '特茶' in item:
+    print('特売品は割引対象外です')
