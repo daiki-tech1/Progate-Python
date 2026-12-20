@@ -1,0 +1,6 @@
+total = 500
+
+if total >= 1000:
+    print('送料が無料になります')
+else:
+    print(f'あと{1000-total}円で送料無料です')
