@@ -1,0 +1,14 @@
+total = 1500
+is_member = True
+if total >= 1000 and is_member:
+    print('クーポンが使えます')
+
+
+rank = 'silver'
+if rank == 'gold' or rank == 'silver':
+    print('会員割引があります')
+
+
+sale_ended = False
+if not sale_ended:
+    print('セールはまだ開催中です')
