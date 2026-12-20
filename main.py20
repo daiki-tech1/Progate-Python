@@ -1,0 +1,11 @@
+total = 800
+is_member = True
+
+
+shipping = '無料' if total >=1000 else '有料'
+print(f'送料: {shipping}')
+
+
+discount_rate = 0 
+discount_rate = 10 if is_member else 0
+print(f'割引率: {discount_rate}%')
