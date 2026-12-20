@@ -1,0 +1,11 @@
+is_member = True
+total = 1500
+
+if is_member:
+    print('会員割引を判定します')
+    if total >= 2000:
+        print('会員割引: 200円引き')
+    else:
+        print('会員割引: 100円引き')
+else:
+    print('割引はありません')
