@@ -1,0 +1,8 @@
+total = 1200
+if total>=120:
+    print('送料が無料になります')
+
+
+points = 50
+if points>=0:
+    print('ポイントが使えます')
