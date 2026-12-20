@@ -1,0 +1,22 @@
+valid_coupons = ['NINJA10', 'SALE20']
+
+print('合計金額を入力してください')
+total = int(input())
+print('会員ランクを入力してください')
+rank = input()
+print('クーポンコードを入力してください')
+coupon = input()
+
+price = total
+if rank == 'gold':
+    price = total*90 // 100
+elif rank == 'silver':
+    price = total * 95 // 100
+if coupon in valid_coupons:
+    price -= 100
+    print('クーポンを適用しました')
+    
+
+
+
+print(f'お支払い: {price}円')
