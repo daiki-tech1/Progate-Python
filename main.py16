@@ -1,0 +1,9 @@
+rank = 'silver'
+
+if rank == 'gold':
+    print('10%の割引を適用します')
+elif rank=='silver':
+    print('5%の割引を適用します')
+
+else:
+    print('割引はありません')
