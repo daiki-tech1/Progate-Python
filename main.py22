@@ -1,0 +1,2 @@
+prices = [150, 120, 200]
+print(prices)
