@@ -1,0 +1,7 @@
+prices = [150, 120, 200]
+prices[2]=220
+prices.append(90)
+print(f'商品数: {len(prices)}円')
+print(f'合計: {sum(prices)}円')
+print(f'最高: {max(prices)}円')
+print(f'最低: {min(prices)}円')
