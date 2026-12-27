@@ -1,0 +1,4 @@
+sales = [3200, 2800, 4100, 3600, 2900, 3800, 2500]
+print(sales[:3])
+print(sales[-2:])
+print(sales[2:5])
