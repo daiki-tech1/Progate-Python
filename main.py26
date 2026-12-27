@@ -1,0 +1,5 @@
+sales = [3200, 3100, 4100, 3600, 2900]
+print(f'件数: {len(sales)}円')
+print(f'合計: {sum(sales)}円')
+print(f'最高: {max(sales)}円')
+print(f'最低: {min(sales)}円')
