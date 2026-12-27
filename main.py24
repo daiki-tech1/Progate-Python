@@ -1,0 +1,5 @@
+prices = [150, 120, 200]
+prices[1] = 130
+prices.append(180)
+prices.insert(0, 90)
+print(prices)
