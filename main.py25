@@ -1,0 +1,4 @@
+prices = [90, 150, 130, 200, 180]
+del prices[0]
+prices.remove(130)
+print(prices)
