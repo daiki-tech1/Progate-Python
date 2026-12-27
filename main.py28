@@ -1,0 +1,4 @@
+menu = ['お茶', 'おにぎり', 'パン', 'お茶']
+print('コーヒー' in menu)
+print(menu.index('おにぎり'))
+print(menu.count('お茶'))
