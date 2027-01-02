@@ -1,0 +1,4 @@
+day = 1
+while day <= 7:
+    print(f'{day}日目の売上を記録しました')
+    day += 1
