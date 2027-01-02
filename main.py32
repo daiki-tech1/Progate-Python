@@ -1,0 +1,5 @@
+prices = [150, 120, 80, 300, 200]
+total = 0
+for price in prices: 
+    total += price
+print(f'合計: {total}円')
